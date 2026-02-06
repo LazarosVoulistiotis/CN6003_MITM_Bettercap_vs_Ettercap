@@ -1,0 +1,14 @@
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Office temp
+~$*.docx
+*.tmp
+
+# Big captures (πρότεινε να ΜΗΝ ανέβουν στο git)
+*.pcap
+*.pcapng
+*.cap
+*.dmp
